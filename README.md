@@ -37,6 +37,7 @@ A curated list of open source projects used in nuclear science and engineering.
 - [ACE Format](https://github.com/NuclearData/ACEFormat) — Documentation of the ACE format
 - [csg2csg](https://github.com/makeclean/csg2csg) — Tool to translate between different CSG types
 - [DAGMC](https://github.com/svalinn/DAGMC) — Direct accelerated geometry Monte Carlo toolkit
+- [FluxAtlas](https://github.com/nazeeh111/FLUXATLAS) — Compare saved OpenMC radiation-transport results with learned radiation fields and their uncertainty.
 - [GeoUNED](https://github.com/GEOUNED-org/GEOUNED) — FreeCAD-based tool to convert from CAD to CSG and vice versa
 - [KDSource](https://github.com/KDSource/KDSource) — A tool for generating KDE surface sources from Monte Carlo simulations
 - [McCAD](https://github.com/inr-kit/McCAD-Library) — C++ Library for CAD (BRep) to Monte Carlo (CSG) Conversion
